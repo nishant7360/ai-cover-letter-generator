@@ -16,7 +16,7 @@ llm_small = ChatGroq(
 
 resume_structured_llm = llm_small.with_structured_output(
     ResumeProfile,
-    method="json_schema"
+    method="json_mode"
 )
 
 jd_structured_llm = llm_small.with_structured_output(JobProfile,method="json_schema")
