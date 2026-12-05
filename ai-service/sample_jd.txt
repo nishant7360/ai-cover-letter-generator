@@ -1,0 +1,31 @@
+Senior Backend Engineer
+Company: Nimbus Analytics Pvt. Ltd.
+Location: Bengaluru (Hybrid)
+
+About Us
+Nimbus Analytics builds data products for retail businesses. We are a team of 120 people and growing fast.
+
+Responsibilities
+- Design, develop, and maintain scalable backend services and REST APIs
+- Collaborate with data scientists to deploy machine learning models to production
+- Write clean, testable code and perform code reviews
+- Monitor application performance and troubleshoot production issues
+- Mentor junior engineers
+
+Requirements
+- Bachelor's degree in Computer Science, Engineering, or a related field
+- 4+ years of experience in backend development
+- Strong proficiency in Python and SQL
+- Hands-on experience with FastAPI or Flask
+- Experience working with PostgreSQL and Redis
+- Familiarity with Docker and CI/CD pipelines
+- AWS Certified Developer certification
+
+Nice to Have
+- Experience with Kubernetes
+- Knowledge of Kafka or other message queues
+- Prior experience in a startup environment
+- Master's degree in a related field
+
+Benefits
+Competitive salary, health insurance, flexible working hours, and learning budget.

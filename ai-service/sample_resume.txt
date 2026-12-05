@@ -1,0 +1,42 @@
+Rahul Sharma
+Email: rahul.sharma@example.com | Phone: +91 98765 43210
+LinkedIn: linkedin.com/in/rahulsharma | GitHub: github.com/rahulsharma
+
+SUMMARY
+Backend developer with experience building APIs and data pipelines.
+
+SKILLS
+Languages: Python, SQL, JavaScript
+Frameworks: FastAPI, Flask, Pydantic
+Tools: Docker, Git, PostgreSQL, Redis
+Soft Skills: Communication, Teamwork
+
+EXPERIENCE
+Software Engineer, TechNova Solutions Pvt. Ltd. (June 2022 - Present)
+- Built and maintained REST APIs using FastAPI serving 50k+ daily requests
+- Reduced database query time by 40% through indexing and query optimization
+- Containerized services with Docker and set up CI pipelines
+
+Software Engineering Intern, DataBridge Labs (Jan 2022 - May 2022)
+- Wrote ETL scripts in Python to clean and load CSV data into PostgreSQL
+- Assisted in writing unit tests using pytest
+
+EDUCATION
+B.Tech in Computer Science and Engineering
+National Institute of Technology, Agartala (2018 - 2022)
+CGPA: 8.4/10
+
+Higher Secondary (Class XII), Science Stream
+Holy Cross School, Agartala (2018), 91%
+
+PROJECTS
+Resume Screening Tool
+- Built an app that ranks resumes against job descriptions using Python and spaCy
+- Deployed using Docker on a cloud VM
+
+Expense Tracker API
+- REST API for personal expense tracking using Flask and PostgreSQL
+- Implemented JWT authentication
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner (2023)
